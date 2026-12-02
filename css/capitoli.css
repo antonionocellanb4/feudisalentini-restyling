@@ -1,0 +1,73 @@
+/* HOME "CAPITOLI" (capitoli.html): direzione klimtwine. Serif sottile gigante (Fraunces, token di base.css), bottiglie protagoniste,
+   un capitolo a schermo intero per collezione nel suo colore, che si ferma e si vela quando arriva il prossimo. */
+.page-cap { background: var(--cream); }
+.page-cap main > section { position: relative; }
+
+/* ---------- apertura: la frase grande, la bottiglia che le galleggia sopra ---------- */
+.cp-hero { position: relative; display: grid; place-items: center; height: 100svh; min-height: 560px; padding: var(--header-h) var(--pad-x) 32px; overflow: hidden; text-align: center; }
+.cp-hero__sopra { position: absolute; top: calc(var(--header-h) + 24px); left: 0; right: 0; margin: 0; font-size: var(--fs-small); color: var(--mute); }
+.cp-hero__t { position: relative; z-index: 1; margin: 0; font-size: clamp(3.4rem, 11.5vw, 13rem); font-weight: var(--title-weight); letter-spacing: var(--title-track); line-height: .92; }
+.cp-hero__bott { position: absolute; z-index: 2; left: 50%; top: 50%; height: min(74svh, 760px); width: auto; margin: calc(min(74svh, 760px) / -2) 0 0; translate: -50% 0;
+  filter: drop-shadow(0 40px 40px rgb(21 16 13 / .22)); pointer-events: none; }
+.cp-hero__sotto { position: absolute; z-index: 3; bottom: 104px; left: 0; right: 0; margin: 0; font-size: var(--fs-lead); color: var(--ink-2); }
+.cp-hero__scorri { position: absolute; bottom: 108px; right: var(--pad-x); font-size: var(--fs-small); color: var(--mute); }
+
+/* ---------- il paragrafo che si accende ---------- */
+.cp-intro { display: flex; flex-direction: column; align-items: center; gap: 40px; padding: var(--sec-y) var(--pad-x); text-align: center; }
+.cp-intro__p { margin: 0; max-width: 30ch; font-family: var(--font-display); font-weight: 300; font-size: clamp(1.8rem, 3.6vw, 3.4rem); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+
+/* ---------- capitoli: uno schermo per collezione, fermo finché il prossimo non gli sale sopra ---------- */
+.cp-cap { position: sticky; top: 0; height: 100svh; min-height: 620px; background: var(--night); color: var(--paper); overflow: hidden; }
+.cp-cap__in { position: relative; height: 100%; padding: calc(var(--header-h) + 24px) var(--pad-x) 96px; transform-origin: 50% 0;
+  background: radial-gradient(55% 60% at 50% 55%, rgb(255 255 255 / .13), transparent 70%), radial-gradient(120% 90% at 50% 120%, var(--c2), transparent 60%), var(--c); }
+.cp-cap__in::after { content: ''; position: absolute; inset: 0; z-index: 5; background: #000; opacity: var(--velo, 0); pointer-events: none; }
+.cp-cap__n { position: relative; z-index: 1; margin: 0; font-size: var(--fs-small); font-weight: 500; }
+.cp-cap__n span { opacity: .6; }
+.cp-cap__t { position: relative; z-index: 1; margin: 8px 0 0; max-width: 9ch; font-size: clamp(3.6rem, 11vw, 12.5rem); font-weight: var(--title-weight); letter-spacing: var(--title-track); line-height: .9; }
+.cp-cap__bott { position: absolute; z-index: 2; left: 50%; bottom: 72px; height: min(70svh, 720px); width: auto; translate: -50% 0; filter: drop-shadow(0 36px 36px rgb(0 0 0 / .35)); }
+.cp-cap__sx, .cp-cap__dx { position: absolute; z-index: 3; bottom: 96px; }
+.cp-cap__sx { left: var(--pad-x); width: min(26vw, 340px); }
+.cp-cap__dx { right: var(--pad-x); width: min(28vw, 400px); }
+.cp-cap__tappa { margin: 0; font-size: var(--fs-small); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
+.cp-cap__riga { margin: 12px 0 0; font-family: var(--font-display); font-weight: 300; font-size: var(--fs-h3); line-height: 1.15; letter-spacing: -0.02em; }
+.cp-cap__meta { margin: 0; font-size: var(--fs-small); font-weight: 600; }
+.cp-cap__d { margin: 10px 0 0; color: var(--paper-2); }
+.cp-cap__cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.cp-cap .btn--line { color: var(--paper); border-color: currentColor; }
+
+/* ---------- il territorio: foto in fila che scorrono di lato ---------- */
+.cp-terra { padding-block: var(--sec-y); background: var(--cream); }
+.cp-terra__head { display: grid; grid-template-columns: 1fr minmax(0, 420px); gap: 32px; align-items: end; padding-inline: var(--pad-x); }
+.cp-terra__head p { margin: 0; color: var(--ink-2); }
+.cp-terra__t { margin: 0; font-size: var(--fs-h2); font-weight: var(--title-weight); letter-spacing: var(--title-track); line-height: .95; }
+.cp-terra__foto { display: flex; gap: 16px; margin: clamp(32px, 5vw, 64px) 0 0; padding: 0 var(--pad-x) 8px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--pad-x); scrollbar-width: none; }
+.cp-terra__foto::-webkit-scrollbar { display: none; }
+.cp-terra__foto li { flex: none; width: clamp(260px, 30vw, 460px); scroll-snap-align: start; }
+.cp-terra__foto img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); }
+.cp-terra__foto span { display: block; margin-top: 12px; font-size: var(--fs-small); color: var(--mute); }
+
+/* ---------- visite ---------- */
+.cp-visite { padding: 0 var(--pad-x) var(--sec-y); background: var(--cream); }
+.cp-visite__t { margin: 0; font-size: var(--fs-h2); font-weight: var(--title-weight); letter-spacing: var(--title-track); line-height: .95; }
+.cp-visite__lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: clamp(32px, 5vw, 64px); }
+.cp-visita { display: flex; flex-direction: column; color: inherit; text-decoration: none; }
+.cp-visita img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); transition: opacity .3s; }
+.cp-visita:hover img { opacity: .85; }
+.cp-visita__meta { margin-top: 16px; font-size: var(--fs-small); color: var(--mute); }
+.cp-visita__t { margin-top: 4px; font-family: var(--font-display); font-size: var(--fs-h3); font-weight: 300; line-height: 1.1; }
+.cp-visita__d { margin-top: 8px; color: var(--ink-2); }
+
+/* ---------- telefono: nome in alto, bottiglia al centro, testi sotto ---------- */
+@media (max-width: 767px) {
+  .cp-hero__bott { height: 58svh; margin-top: -29svh; }
+  .cp-hero__scorri { display: none; }
+  .cp-cap__in { display: flex; flex-direction: column; padding-bottom: 88px; }
+  .cp-cap__t { font-size: clamp(2.8rem, 14vw, 4.4rem); }
+  .cp-cap__sx, .cp-cap__dx, .cp-cap__bott { position: static; width: auto; translate: none; }
+  .cp-cap__sx { margin-top: 12px; }
+  .cp-cap__riga { font-size: 1.25rem; }
+  .cp-cap__bott { flex: 1; min-height: 0; height: auto; max-height: 44svh; align-self: center; object-fit: contain; margin: 8px 0; }
+  .cp-cap__d { display: none; }
+  .cp-cap__cta { margin-top: 12px; }
+  .cp-terra__head { grid-template-columns: 1fr; }
+}

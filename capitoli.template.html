@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="it">
+<head>
+<!-- @include sections/_head.html -->
+<!-- HOME "CAPITOLI" (2 dic 2026, Saverio): direzione artistica di klimtwine.com/en, richiesta esplicita. Una frase grande con la bottiglia che
+     galleggia sopra, il paragrafo che si accende, poi un capitolo a schermo intero per collezione: fondo nel suo colore (js/dati-bf.js), numero e nome
+     giganti, bottiglia al centro, testi ai lati; il capitolo dopo sale sopra quello fermo, che si vela. Pillola "I nostri vini" e titoli lettera per
+     lettera da js/moderna-kit.js. I capitoli li scrive js/capitoli.js dai dati; testi di marchio e vini sono del cliente. -->
+<title>Feudi Salentini · Capitoli</title>
+<meta name="description" content="Feudi Salentini: Primitivo di Manduria, Negroamaro e i vini del Salento della famiglia Varvaglione, a Leporano (TA).">
+<link rel="stylesheet" href="css/moderna-kit.css">
+<link rel="stylesheet" href="css/capitoli.css">
+</head>
+<body class="page-cap">
+<!-- @include sections/header.html -->
+<main id="main">
+
+  <section class="cp-hero" data-subito aria-labelledby="cp-t">
+    <p class="cp-hero__sopra">Feudi Salentini · Leporano, sul mar Ionio</p>
+    <h1 class="cp-hero__t" id="cp-t" data-chars data-ritardo="0.4">Una giornata al feudo.</h1>
+    <img class="cp-hero__bott" src="assets/bottles/primitivo53.webp" alt="" fetchpriority="high">
+    <p class="cp-hero__sotto">Dalla torre al tramonto, ogni tappa è una collezione.</p>
+    <span class="cp-hero__scorri" aria-hidden="true">Scorri</span>
+  </section>
+
+  <section class="cp-intro" id="azienda" aria-label="La cantina">
+    <p class="cp-intro__p" data-parole>Feudi Salentini è la cantina della famiglia Varvaglione, a Leporano, in provincia di Taranto, sul mar Ionio. Produce vini dai vitigni autoctoni pugliesi per eccellenza: Primitivo, Negroamaro, Verdeca e Malvasia Bianca.</p>
+    <a class="btn btn--line" href="azienda.html">La cantina</a>
+  </section>
+
+  <section class="cp-capitoli" id="collezioni" aria-label="Le collezioni"></section>
+
+  <section class="cp-terra" aria-labelledby="cp-terra-t">
+    <div class="cp-terra__head">
+      <h2 class="cp-terra__t" id="cp-terra-t" data-chars>Leporano, sul mar Ionio.</h2>
+      <p>La masseria di famiglia, il Primitivo ad alberello, le barrique in cantina e il mare a due passi.</p>
+    </div>
+    <ul class="cp-terra__foto" tabindex="0" aria-label="Fotografie del territorio, scorrono in orizzontale">
+      <li><img src="assets/photo/masseria-vigne.webp" alt="" loading="lazy"><span>La masseria di famiglia</span></li>
+      <li><img src="assets/photo/alberello.webp" alt="" loading="lazy"><span>Il Primitivo ad alberello</span></li>
+      <li><img src="assets/photo/barriques.webp" alt="" loading="lazy"><span>Le barrique in cantina</span></li>
+      <li><img src="assets/photo/torre-mare.webp" alt="" loading="lazy"><span>Il mar Ionio, a due passi</span></li>
+      <li><img src="assets/photo/vigna-tramonto.webp" alt="" loading="lazy"><span>La vigna al tramonto</span></li>
+    </ul>
+  </section>
+
+  <section class="cp-visite" id="visite" aria-labelledby="cp-vis-t">
+    <h2 class="cp-visite__t" id="cp-vis-t" data-chars>Venite a trovarci.</h2>
+    <div class="cp-visite__lista"></div>
+  </section>
+
+</main>
+<!-- @include sections/footer.html -->
+<!-- @include sections/_scripts.html -->
+<script src="js/moderna-kit.js"></script>
+<script src="js/dati-bf.js"></script>
+<script src="js/capitoli.js"></script>
+</body>
+</html>
