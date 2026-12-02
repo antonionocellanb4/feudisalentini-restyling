@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+<!-- @include sections/_head.html -->
+<!-- HOME "VIGNA" (2 dic 2026, Saverio): "una versione più fedele a moncalisse.com/en" di quella di foto.html. Da Moncalisse l'impaginazione:
+     apertura a foto piene che si alternano col marchio bianco al centro e il meteo della vigna in basso, titolo maiuscolo con le grazie, righe a tre
+     colonne (titolo | testo | foto alta che scorre più lenta) che si alternano, una foto larga, la notizia, lo slider a tutto schermo con la carta
+     crema numerata. Marchio, testi, foto e vini sono del cliente. Stile css/vigna.css, comportamento js/vigna.js. -->
+<title>Feudi Salentini · Vigna</title>
+<meta name="description" content="Feudi Salentini: Primitivo di Manduria, Negroamaro e i vini del Salento della famiglia Varvaglione, a Leporano (TA).">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Archivo:wdth,wght@100..125,300..600&display=swap">
+<link rel="stylesheet" href="css/vigna.css">
+</head>
+<body class="page-vg">
+<!-- @include sections/header.html -->
+<main id="main">
+
+  <!-- apertura: foto che si alternano, marchio al centro, meteo della vigna -->
+  <section class="vg-banner hero--dark" id="hero" aria-label="Feudi Salentini">
+    <div class="vg-banner__foto" aria-hidden="true">
+      <img src="assets/photo/masseria-vigne.webp" alt="" class="is-on" fetchpriority="high">
+      <img src="assets/photo/vigna-tramonto.webp" alt="">
+      <img src="assets/photo/torre-mare.webp" alt="">
+    </div>
+    <h1 class="vg-banner__logo"><span class="vg-marchio" role="img" aria-label="Feudi Salentini"></span></h1>
+    <p class="vg-meteo" hidden><span>Vigna Feudi Salentini · Leporano</span> <span data-meteo="t"></span> <span data-meteo="v"></span> <span data-meteo="u"></span></p>
+  </section>
+
+  <div class="vg-strip vg-titolo" data-sale>
+    <h2 class="vg-h2">Feudi Salentini, i vini del Salento sul mar Ionio</h2>
+  </div>
+
+  <div class="vg-strip vg-tre vg-intro" id="azienda">
+    <div class="vg-testo" data-sale>
+      <p>Feudi Salentini è la cantina della famiglia Varvaglione, a Leporano, in provincia di Taranto, sul mar Ionio.</p>
+      <p>Produce vini dai vitigni autoctoni pugliesi per eccellenza: Primitivo, Negroamaro, Verdeca e Malvasia Bianca.</p>
+    </div>
+    <span class="vg-intro__marchio" aria-hidden="true"></span>
+  </div>
+
+  <div class="vg-strip vg-tre">
+    <h2 class="vg-h2" data-sale>La terra rossa</h2>
+    <div class="vg-testo" data-sale>
+      <p>Il Primitivo cresce ad alberello, la forma bassa e antica della vite salentina, nella terra rossa del Salento.</p>
+      <p>Dalle vecchie vigne, raccolte a mano dopo un'attenta selezione, nasce il Primitivo di Manduria della Collezione 53.</p>
+    </div>
+    <figure class="vg-foto vg-foto--alta"><img src="assets/photo/alberello.webp" alt="Una vite di Primitivo ad alberello" loading="lazy"></figure>
+  </div>
+
+  <div class="vg-strip">
+    <figure class="vg-foto vg-foto--larga"><img src="assets/photo/mare-salento.webp" alt="Il mar Ionio lungo la costa salentina" loading="lazy"></figure>
+  </div>
+
+  <div class="vg-strip vg-tre vg-tre--inv">
+    <figure class="vg-foto vg-foto--media"><img src="assets/photo/barriques.webp" alt="Le barrique in cantina" loading="lazy"></figure>
+    <h2 class="vg-h2" data-sale>La cantina</h2>
+    <div class="vg-testo" data-sale>
+      <p>A due passi dal mare, la masseria di famiglia e la cantina, dove il Primitivo di Manduria della Collezione 53 affina in barrique.</p>
+      <p>Il bilancio di sostenibilità 2025 è online: <a href="https://feudisalentini.com/wp-content/uploads/2026/08/Feudi_bilancio-di-sostenibilita_2025.pdf" target="_blank" rel="noopener">leggilo in PDF</a>.</p>
+      <a class="vg-link" href="azienda.html">La cantina</a>
+    </div>
+  </div>
+
+  <div class="vg-strip vg-news">
+    <div data-sale>
+      <p class="vg-pre">News</p>
+      <h3 class="vg-h3" data-news="t"></h3>
+      <p class="vg-news__data" data-news="d"></p>
+      <a class="vg-link" data-news="a" target="_blank" rel="noopener">Leggi l'articolo</a>
+    </div>
+    <figure class="vg-foto vg-foto--news"><img data-news="img" alt="" loading="lazy"></figure>
+  </div>
+
+  <!-- slider a tutto schermo: foto piena e carta crema numerata -->
+  <section class="vg-slider" id="collezioni" aria-roledescription="carosello" aria-label="Scopri Feudi Salentini">
+    <div class="vg-slider__track"></div>
+    <div class="vg-slider__frecce">
+      <button type="button" data-dir="-1" aria-label="Precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+      <button type="button" data-dir="1" aria-label="Successiva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+    </div>
+  </section>
+
+</main>
+<!-- @include sections/footer.html -->
+<!-- @include sections/_scripts.html -->
+<script src="js/vigna.js"></script>
+</body>
+</html>
